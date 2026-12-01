@@ -6,22 +6,19 @@
   <meta name="description" content="Suppanut Posiri's personal website">
   <title>Suppanut Posiri | Introduction</title>
   <style>
-    :root { color-scheme: light; --ink: #203047; --muted: #64748b; --accent: #6c63ff; --paper: #fff; }
+    :root { color-scheme: light; --ink: #202938; --muted: #687386; --accent: #4257a6; --line: #e6e9ef; }
     * { box-sizing: border-box; }
-    body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; color: var(--ink); background: linear-gradient(135deg, #eef2ff, #f8fafc 55%, #fce7f3); }
-    header { padding: 4.5rem 1.25rem 3.5rem; text-align: center; }
-    header p { color: var(--muted); margin: .5rem 0 0; }
-    h1 { font-size: clamp(2.2rem, 7vw, 4rem); margin: 0; letter-spacing: -.04em; }
-    main { width: min(900px, calc(100% - 2rem)); margin: 0 auto 4rem; }
-    .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 1rem; }
-    .card { background: var(--paper); border: 1px solid #e2e8f0; border-radius: 1.25rem; padding: 1.5rem; box-shadow: 0 12px 30px #33415512; }
-    .card h2 { margin: 0 0 .5rem; font-size: 1.15rem; }
-    .card p { color: var(--muted); margin: 0 0 1rem; }
-    a { color: var(--accent); font-weight: 650; text-decoration-thickness: 1px; text-underline-offset: 3px; }
-    a:hover { color: #4338ca; }
-    .hobby-link { display: inline-block; margin-top: 1.25rem; padding: .8rem 1.1rem; color: white; background: var(--accent); border-radius: .75rem; text-decoration: none; }
-    .hobby-link:hover { color: white; background: #5148e5; }
-    footer { padding: 1.5rem; text-align: center; color: var(--muted); font-size: .9rem; }
+    body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; color: var(--ink); background: #fff; }
+    header { padding: 5rem 1.5rem 3rem; text-align: center; }
+    h1 { margin: 0; font-size: clamp(2.25rem, 7vw, 3.5rem); letter-spacing: -.04em; }
+    header p { color: var(--muted); margin: .75rem 0 0; }
+    main { width: min(640px, calc(100% - 3rem)); margin: 0 auto 5rem; }
+    .interests { display: grid; }
+    .interest { padding: 1.5rem 0; border-bottom: 1px solid var(--line); }
+    .interest h2 { margin: 0 0 .5rem; font-size: 1.1rem; }
+    .interest p { color: var(--muted); margin: 0; line-height: 1.7; }
+    a { color: var(--accent); text-underline-offset: 3px; }
+    a:hover { color: #293d83; }
   </style>
 </head>
 <body>
@@ -30,25 +27,20 @@
     <p>Welcome to my website</p>
   </header>
   <main>
-    <section class="cards" aria-label="Personal interests">
-      <article class="card">
-        <h2>🎵 My Favorite Music</h2>
-        <p>Die For You — Joji</p>
-        <a href="https://youtu.be/kIEWJ1ljEro?si=ST5rYGnlhlXaNwVr">Listen to Die For You</a>
+    <section class="interests" aria-label="Personal interests">
+      <article class="interest">
+        <h2>Favorite music</h2>
+        <p>Die For You — Joji · <a href="https://youtu.be/kIEWJ1ljEro?si=ST5rYGnlhlXaNwVr">Listen</a></p>
       </article>
-      <article class="card">
-        <h2>🎬 Favorite Movie</h2>
-        <p>Transformers 4: Age of Extinction</p>
-        <a href="https://youtu.be/T9bQCAWahLk?si=EN7NPrrBRjIHJX_J" target="_blank" rel="noopener noreferrer">Watch the Transformers 4 trailer</a>
+      <article class="interest">
+        <h2>Favorite movie</h2>
+        <p>Transformers 4: Age of Extinction · <a href="https://youtu.be/T9bQCAWahLk?si=EN7NPrrBRjIHJX_J" target="_blank" rel="noopener noreferrer">Watch trailer</a></p>
       </article>
-      <article class="card">
-        <h2>🎸 Hobbies</h2>
-        <p>Playing video games</p>
-        <a href="hobbies.html">Explore my hobbies →</a>
+      <article class="interest">
+        <h2>Hobbies</h2>
+        <p>Playing video games · <a href="hobbies.html">More about my hobbies</a></p>
       </article>
     </section>
-    <a class="hobby-link" href="hobbies.html">See more</a>
   </main>
-  <footer>Made for Suppanut Posiri</footer>
 </body>
 </html>
